@@ -1,5 +1,9 @@
 using BlazorHiPrint.Sample.Components;
 
+
+//×öÒ»¸ö²âÊÔ°É
+
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
