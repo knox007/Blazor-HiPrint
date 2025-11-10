@@ -1,7 +1,7 @@
 using BlazorHiPrint.Sample.Components;
 
 
-//×öÒ»¸ö²âÊÔ°É
+//just a comment to change git diff detection
 
 
 var builder = WebApplication.CreateBuilder(args);
